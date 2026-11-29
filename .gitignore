@@ -1,0 +1,8 @@
+bin/
+data/
+obj/
+tmp/
+logs/
+.idea
+.vscode
+REST-API.md
